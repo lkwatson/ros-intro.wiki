@@ -22,3 +22,5 @@ Once your VM is all setup, we can now install ROS!
 * Follow the steps outlined in the [ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu) using Terminal. Install "Desktop-Full Install".
 
 Congrats, ROS is now installed!
+
+It's recommended you also follow instructions to install [rosbash](https://github.com/HumaRobotics/rosbash) which adds some nifty shortcuts to bash for ROS. It's not required, but rosbash commands are used in this guide.

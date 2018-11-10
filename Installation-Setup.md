@@ -17,3 +17,8 @@ Open VirtualBox:
 * In the main VirtualBox window, select your new VM and hit "Start" in the top bar.
 * It will ask for a disk image, select the Ubuntu ".iso" image you downloaded. 
 * Your VM should launch in a new window. Follow the steps to install Ubuntu on your new VM. You may select the defaults it provides.
+
+Once your VM is all setup, we can now install ROS!
+* Follow the steps outlined in the [ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu) using Terminal. Install "Desktop-Full Install".
+
+Congrats, ROS is now installed!

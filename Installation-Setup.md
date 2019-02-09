@@ -1,8 +1,8 @@
 # Setup
 
-Let's get your system setup to run ROS! If you're on Linux, you should follow the fairly straightforward instructions directly on the [ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu). Select "Desktop-Full Install".
+Let's get your system setup to run ROS! **If you're on Linux**, you should follow the fairly straightforward instructions directly on the [ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu). Follow instructions for the "Desktop-Full Install".
 
-If you're on Windows or Mac, you have the option of using a virtual machine or Docker. A virtual machine gives you a nice GUI and is a bit more user-friendly to setup. We'll be using VirtualBox here because it's free. Docker gives you a little more power, and isn't too difficult to get running.
+If you're on Windows or Mac, you have the option of using a virtual machine or Docker. A virtual machine gives you a nice GUI and is a bit more user-friendly to setup. We'll be using VirtualBox here because it's free. If you have access to VMWare Fusion, many have found that to be more performant. Docker gives you better performance and tools, but is a little more advanced and doesn't fully emulate a Linux setup.
 
 ## VirtualBox
 
@@ -22,5 +22,3 @@ Once your VM is all setup, we can now install ROS!
 * Follow the steps outlined in the [ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu) using Terminal. Install "Desktop-Full Install".
 
 Congrats, ROS is now installed!
-
-It's recommended you also follow instructions to install [rosbash](https://github.com/HumaRobotics/rosbash) which adds some nifty shortcuts to bash for ROS. It's not required, but rosbash commands are used in this guide.
